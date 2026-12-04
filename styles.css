@@ -90,6 +90,12 @@ body {
 .card-alone-black {
   border-color: #1f2937;
 }
+.card-music {
+  border-color: #f59e0b;
+}
+.card-money {
+  border-color: green;
+}
 
 /* Responsive layout */
 @media (max-width: 1100px) {
